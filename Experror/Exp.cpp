@@ -11,10 +11,10 @@
 
 using namespace std;
 
-const int minTemp = -60;
-const int maxTemp = 60;
-const int minDays = 1;
-const int maxDays = 100;
+int minTemp = -60;
+int maxTemp = 60;
+int minDays = 1;
+int maxDays = 100;
 
 int parseInteger(const string& text) {
   if (text.empty()) {
@@ -120,8 +120,7 @@ int main() {
 
     readTemperatures(fileName, temperature, frostDays);
 
-    cout << "Minimum temperature: " << temperature << " C\n";
-    cout << "Frosty days: " << frostDays << "\n";
+    cout << "Minimum temperature: " << temperature << " C\n" << "Frosty days: " << frostDays << "\n";
 
   }
   catch (const invalid_argument& error) {
